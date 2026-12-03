@@ -1,8 +1,17 @@
 # Corpus index (by tag)
 
-_Generated from 408 items. See `items.jsonl` / `corpus.db` for full fields._
+_Generated from 415 items. See `items.jsonl` / `corpus.db` for full fields._
 
 ## By date
+
+### 2026-12-03
+- [MergeReady-Bench: Evaluating and Improving Coding Agents Beyond Test Passing (arXiv 2612.02506)](https://arxiv.org/abs/2612.02506)
+- [Locally Correct, Globally Wrong (arXiv 2612.04234) + The Placebo Improvement (arXiv 2612.02507)](https://arxiv.org/abs/2612.04234)
+- [Safe Continuation in LLM Agents: Runtime and Tool-Contract Boundaries (arXiv 2612.02524)](https://arxiv.org/abs/2612.02524)
+- [Right Intent, Malicious Action: Intent-Bound Authorization for MCP Tool Calls (arXiv 2612.03586)](https://arxiv.org/abs/2612.03586)
+- [Claude Code v2.1.335 (+ Codex: no new stable since rust-v0.173.0): Interrupt hook event with who/how, session.stop source/via, harness-audit, click-to-view, no re-run of prompted reply after restart](https://github.com/anthropics/claude-code/releases/tag/v2.1.335)
+- [ACP #3032: client-set session titles (session/set_title) move to Preview](https://github.com/agentclientprotocol/agent-client-protocol/pull/3032)
+- [Also-noted: ShellOrScreen (2612.04217), Trace Comparison (2612.04118), Agent Control as Code (2612.03493), Did the Finding Go Away? (2612.02546), Actions Without Reasons (2612.02919), ClarifySDK (2612.04314)](https://arxiv.org/abs/2612.04217)
 
 ### 2026-12-02
 - [From Traces to Work Representations: Supporting Sensemaking of Long-Horizon AI Agent Work (arXiv 2612.01143)](https://arxiv.org/abs/2612.01143)
