@@ -1,8 +1,17 @@
 # Corpus index (by tag)
 
-_Generated from 415 items. See `items.jsonl` / `corpus.db` for full fields._
+_Generated from 422 items. See `items.jsonl` / `corpus.db` for full fields._
 
 ## By date
+
+### 2026-12-04
+- [HarnessTax: How Much Does the Harness Matter for Coding Agents? (arXiv 2612.05657)](https://arxiv.org/abs/2612.05657)
+- [TraceMetis: Towards Agent Comprehensibility (arXiv 2612.05953)](https://arxiv.org/abs/2612.05953)
+- [Where Did This Come From, and Why? marimo-lens (arXiv 2612.05904)](https://arxiv.org/abs/2612.05904)
+- [Compose: Orchestrating Coding Agents for Large-Scale Multi-Repository Code Migrations (arXiv 2612.06202)](https://arxiv.org/abs/2612.06202)
+- [OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant (arXiv 2612.04826) + When the Price Matches but the Order Changes (arXiv 2612.05226)](https://arxiv.org/abs/2612.04826)
+- [Codex rust-v0.174.0 + Claude Code v2.1.336: docked Agent Command Center, /status with confirmed permissions, exec honors approvals; teammate prompts from Remote Control, compaction-gave-up line, no re-run of stopped turns](https://github.com/openai/codex/releases/tag/rust-v0.174.0)
+- [Also-noted: TagOut (2612.04470), Don't Over-Engineer It (2612.04613), Knowledge-Action Gap (2612.04866), Cancellation Is Not Reclamation (2612.04803), Which Read Supplied That Reply? (2612.04590), PrismGuard (2612.06137)](https://arxiv.org/abs/2612.04470)
 
 ### 2026-12-03
 - [MergeReady-Bench: Evaluating and Improving Coding Agents Beyond Test Passing (arXiv 2612.02506)](https://arxiv.org/abs/2612.02506)
@@ -621,6 +630,7 @@ _Generated from 415 items. See `items.jsonl` / `corpus.db` for full fields._
 - [ACP RFD #3003: permission config-option category (separate approval policy from mode)](https://github.com/agentclientprotocol/agent-client-protocol/pull/3003)
 - [ACP RFD #2316: Quotas and Limits (quota_update, quota/read, quotaExceeded)](https://github.com/agentclientprotocol/agent-client-protocol/pull/2316)
 - [ACP RFD #3019: Elicitation custom answers (customAnswer keyword, customAnswers capability)](https://github.com/agentclientprotocol/agent-client-protocol/pull/3019)
+- [ACP #3032: client-set session titles (session/set_title) move to Preview](https://github.com/agentclientprotocol/agent-client-protocol/pull/3032)
 
 ### `action-boundary`
 - [Recovery Gone Too Far: Risky Fallback in LLM Agents (arXiv 2611.19886)](https://arxiv.org/abs/2611.19886)
@@ -660,6 +670,8 @@ _Generated from 415 items. See `items.jsonl` / `corpus.db` for full fields._
 - [Also-noted: Interactive Prompting Assistant (2611.35585), Compiling Agent Traces into Typed Workflows (2611.36322), Harness Tax for GUI Agents (2611.36377), Gleipnir one-pass monitors (2611.35673), Human reviewers and LLM security patches (2611.37680)](https://arxiv.org/abs/2611.35585)
 - [Also-noted: HGC Host Governance Contract (2611.40109), LeaveItOutBench absence conventions (2611.41768), Software->Solution Factory gate defects (2611.38501), Access Control from Permissions to Effects (2611.40914), BECOS (2611.40983), Model or Scaffold IRT (2611.41619), Flowsh (2611.41839)](https://arxiv.org/abs/2611.40109)
 - [Also-noted: Session State Recovery (2612.00477), Issue-to-Merge pipeline in production (2612.01448), Context Clash (2612.00485), Supervise-Intervene-Improve robot fleets (2612.02316), Parse Don't Read (2612.00822), Code Slop (2612.01914), ACP #2938 auth state query to Preview](https://arxiv.org/abs/2612.00477)
+- [Also-noted: ShellOrScreen (2612.04217), Trace Comparison (2612.04118), Agent Control as Code (2612.03493), Did the Finding Go Away? (2612.02546), Actions Without Reasons (2612.02919), ClarifySDK (2612.04314)](https://arxiv.org/abs/2612.04217)
+- [Also-noted: TagOut (2612.04470), Don't Over-Engineer It (2612.04613), Knowledge-Action Gap (2612.04866), Cancellation Is Not Reclamation (2612.04803), Which Read Supplied That Reply? (2612.04590), PrismGuard (2612.06137)](https://arxiv.org/abs/2612.04470)
 
 ### `alternatives`
 - [Agentic Path Maps: exposing paths the agent didn't take (arXiv 2611.04183)](https://arxiv.org/abs/2611.04183)
@@ -809,6 +821,9 @@ _Generated from 415 items. See `items.jsonl` / `corpus.db` for full fields._
 - [Execution-Bound Authorization for Delegated AI Agents (arXiv 2612.00103) + Show, Don't Tell: Execution Evidence as a Prerequisite for Tool Use (arXiv 2612.01175)](https://arxiv.org/abs/2612.00103)
 - [Claude Code v2.1.334 + Codex rust-v0.173.0: permission cards say why, agent map, Rewind confirmation where no Undo, onFailure block hooks, refreshed approval/Guardian policy on running threads](https://github.com/anthropics/claude-code/releases/tag/v2.1.334)
 - [Review the Checks Instead of Code (arXiv 2612.01434) + Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug (arXiv 2612.02421)](https://arxiv.org/abs/2612.01434)
+- [Right Intent, Malicious Action: Intent-Bound Authorization for MCP Tool Calls (arXiv 2612.03586)](https://arxiv.org/abs/2612.03586)
+- [Claude Code v2.1.335 (+ Codex: no new stable since rust-v0.173.0): Interrupt hook event with who/how, session.stop source/via, harness-audit, click-to-view, no re-run of prompted reply after restart](https://github.com/anthropics/claude-code/releases/tag/v2.1.335)
+- [OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant (arXiv 2612.04826) + When the Price Matches but the Order Changes (arXiv 2612.05226)](https://arxiv.org/abs/2612.04826)
 
 ### `approval-gates`
 - [Recoverability and Verifier Strength: Preconditions for Unattended Agent Self-Improvement (arXiv 2610.27465)](https://arxiv.org/abs/2610.27465)
@@ -868,6 +883,8 @@ _Generated from 415 items. See `items.jsonl` / `corpus.db` for full fields._
 - [SudoBench: A Contextual Authorization Benchmark for LLM Agents (arXiv 2611.35886)](https://arxiv.org/abs/2611.35886)
 - [Explicit authorization scope improves LLM-based permission checking in coding agents (arXiv 2611.39420)](https://arxiv.org/abs/2611.39420)
 - [Execution-Bound Authorization for Delegated AI Agents (arXiv 2612.00103) + Show, Don't Tell: Execution Evidence as a Prerequisite for Tool Use (arXiv 2612.01175)](https://arxiv.org/abs/2612.00103)
+- [Right Intent, Malicious Action: Intent-Bound Authorization for MCP Tool Calls (arXiv 2612.03586)](https://arxiv.org/abs/2612.03586)
+- [OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant (arXiv 2612.04826) + When the Price Matches but the Order Changes (arXiv 2612.05226)](https://arxiv.org/abs/2612.04826)
 
 ### `authorship`
 - [When Answering Is Administering: Permission Replies That Rewrite Coding-Agent Policy (arXiv 2611.32195)](https://arxiv.org/abs/2611.32195)
@@ -910,6 +927,9 @@ _Generated from 415 items. See `items.jsonl` / `corpus.db` for full fields._
 - [SudoBench: A Contextual Authorization Benchmark for LLM Agents (arXiv 2611.35886)](https://arxiv.org/abs/2611.35886)
 - [MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses (arXiv 2611.37957)](https://arxiv.org/abs/2611.37957)
 - [Freehand: The Bitter Lesson Comes to Agent Harnesses (arXiv 2612.02442) + Can Coding-Agent Leaderboards Tell Whether a Harness Advantage Is Model-Specific? (arXiv 2612.00693)](https://arxiv.org/abs/2612.02442)
+- [MergeReady-Bench: Evaluating and Improving Coding Agents Beyond Test Passing (arXiv 2612.02506)](https://arxiv.org/abs/2612.02506)
+- [Also-noted: ShellOrScreen (2612.04217), Trace Comparison (2612.04118), Agent Control as Code (2612.03493), Did the Finding Go Away? (2612.02546), Actions Without Reasons (2612.02919), ClarifySDK (2612.04314)](https://arxiv.org/abs/2612.04217)
+- [HarnessTax: How Much Does the Harness Matter for Coding Agents? (arXiv 2612.05657)](https://arxiv.org/abs/2612.05657)
 
 ### `benchmark-validity`
 - [RECEIPT: measuring and repairing the return assumption of LLM agents (arXiv 2611.01930)](https://arxiv.org/abs/2611.01930)
@@ -1007,6 +1027,8 @@ _Generated from 415 items. See `items.jsonl` / `corpus.db` for full fields._
 - [Claude Code v2.1.332: compaction summary no longer shown as your prompt, declined calls not counted done, Remote Control waiting status, /permissions refuses dead rules, PreSkillShellCommand hook](https://github.com/anthropics/claude-code/releases/tag/v2.1.332)
 - [Claude Code v2.1.333: stop one workflow agent, prompt consent/isByPerson for mods, Ask render site for permission prompts, skipped-vs-empty MCP fix](https://github.com/anthropics/claude-code/releases/tag/v2.1.333)
 - [Claude Code v2.1.334 + Codex rust-v0.173.0: permission cards say why, agent map, Rewind confirmation where no Undo, onFailure block hooks, refreshed approval/Guardian policy on running threads](https://github.com/anthropics/claude-code/releases/tag/v2.1.334)
+- [Claude Code v2.1.335 (+ Codex: no new stable since rust-v0.173.0): Interrupt hook event with who/how, session.stop source/via, harness-audit, click-to-view, no re-run of prompted reply after restart](https://github.com/anthropics/claude-code/releases/tag/v2.1.335)
+- [Codex rust-v0.174.0 + Claude Code v2.1.336: docked Agent Command Center, /status with confirmed permissions, exec honors approvals; teammate prompts from Remote Control, compaction-gave-up line, no re-run of stopped turns](https://github.com/openai/codex/releases/tag/rust-v0.174.0)
 
 ### `checklist`
 - [Multimodal Judges Flag, Humans Decide: Review-and-Edit Framework (arXiv 2611.13178)](https://arxiv.org/abs/2611.13178)
@@ -1036,6 +1058,7 @@ _Generated from 415 items. See `items.jsonl` / `corpus.db` for full fields._
 ### `claims`
 - [Also-noted: Per-Attack Blocking Hides Catalog Vulnerability (2611.31338), Below the Stopwatch (2611.31460), fork() for Agents (2611.31727), TimeTravelContainer (2611.32255), ShellBench (2611.32946), One Step Four Clocks (2611.31522)](https://arxiv.org/abs/2611.31338)
 - [Proceeding After Seeing: When Coding Agents Act on Users' False Claims About the Code (arXiv 2612.01056)](https://arxiv.org/abs/2612.01056)
+- [Locally Correct, Globally Wrong (arXiv 2612.04234) + The Placebo Improvement (arXiv 2612.02507)](https://arxiv.org/abs/2612.04234)
 
 ### `claims-vs-proof`
 - [Soei: Structured Observability of Evidence and Intent for Multi-Agent AI SE (+ Agentic Process Evidence)](https://arxiv.org/abs/2610.39468)
@@ -1075,6 +1098,7 @@ _Generated from 415 items. See `items.jsonl` / `corpus.db` for full fields._
 - [Losing and Reclaiming Control: How People Describe Control Breakdowns in Public AI Coding-Agent Incidents (arXiv 2611.40089)](https://arxiv.org/abs/2611.40089)
 - [Explicit authorization scope improves LLM-based permission checking in coding agents (arXiv 2611.39420)](https://arxiv.org/abs/2611.39420)
 - [Claude Code v2.1.333: stop one workflow agent, prompt consent/isByPerson for mods, Ask render site for permission prompts, skipped-vs-empty MCP fix](https://github.com/anthropics/claude-code/releases/tag/v2.1.333)
+- [Codex rust-v0.174.0 + Claude Code v2.1.336: docked Agent Command Center, /status with confirmed permissions, exec honors approvals; teammate prompts from Remote Control, compaction-gave-up line, no re-run of stopped turns](https://github.com/openai/codex/releases/tag/rust-v0.174.0)
 
 ### `cli`
 - [RECEIPT: measuring and repairing the return assumption of LLM agents (arXiv 2611.01930)](https://arxiv.org/abs/2611.01930)
@@ -1098,6 +1122,7 @@ _Generated from 415 items. See `items.jsonl` / `corpus.db` for full fields._
 - [LLM Agent Authorization Across Context Compaction (arXiv 2611.32194)](https://arxiv.org/abs/2611.32194)
 - [Losing and Reclaiming Control: How People Describe Control Breakdowns in Public AI Coding-Agent Incidents (arXiv 2611.40089)](https://arxiv.org/abs/2611.40089)
 - [Explicit authorization scope improves LLM-based permission checking in coding agents (arXiv 2611.39420)](https://arxiv.org/abs/2611.39420)
+- [Codex rust-v0.174.0 + Claude Code v2.1.336: docked Agent Command Center, /status with confirmed permissions, exec honors approvals; teammate prompts from Remote Control, compaction-gave-up line, no re-run of stopped turns](https://github.com/openai/codex/releases/tag/rust-v0.174.0)
 
 ### `coding-agent`
 - [Back Up Before You Regret: RegretBench + BackUpper backup layer for coding agents (arXiv 2610.28934)](https://arxiv.org/abs/2610.28934)
@@ -1152,6 +1177,9 @@ _Generated from 415 items. See `items.jsonl` / `corpus.db` for full fields._
 - [Do Coding Agents Follow AGENTS.md? Policy wording and compliance (arXiv 2611.04367)](https://arxiv.org/abs/2611.04367)
 - [Do They Do as They Are Told? Coding Agents' Adherence to Explicit Instructions in Context Files (arXiv 2611.13709)](https://arxiv.org/abs/2611.13709)
 
+### `comprehensibility`
+- [TraceMetis: Towards Agent Comprehensibility (arXiv 2612.05953)](https://arxiv.org/abs/2612.05953)
+
 ### `computer-use`
 - [EnvOS: Auditing Computer-Use Agents When the World Moves On](https://arxiv.org/abs/2610.40246)
 - [Evidence-Guided Recovery for ambiguous tool outcomes and partial execution (arXiv 2610.41453) + Cross-Interface Authorization for computer-use agents (2610.41397)](https://arxiv.org/abs/2610.41453)
@@ -1190,6 +1218,7 @@ _Generated from 415 items. See `items.jsonl` / `corpus.db` for full fields._
 - [CompAct-Bench: A Benchmark for Working-Context Compaction in Long-Horizon Agent Tasks](https://arxiv.org/abs/2611.25673)
 - [When Are Parallel Subagents Effective for Coding? An Empirical Study on Repository Construction (arXiv 2611.33893)](https://arxiv.org/abs/2611.33893)
 - [Also-noted: SmartLens (2611.34377), AX context health (2611.33480), Copilot unified inline edit model (2611.33314), SkillsBench audit (2611.33943), black-box test selection (2611.34617), Pax (Pydantic), ACP #2997](https://arxiv.org/abs/2611.34377)
+- [HarnessTax: How Much Does the Harness Matter for Coding Agents? (arXiv 2612.05657)](https://arxiv.org/abs/2612.05657)
 
 ### `context-files`
 - [AgentTorrent: A Dataset of Context and Harness Engineering Artifacts on GitHub (arXiv 2611.15436)](https://arxiv.org/abs/2611.15436)
@@ -1238,6 +1267,7 @@ _Generated from 415 items. See `items.jsonl` / `corpus.db` for full fields._
 - [When Are Parallel Subagents Effective for Coding? An Empirical Study on Repository Construction (arXiv 2611.33893)](https://arxiv.org/abs/2611.33893)
 - [ACP RFD #2316: Quotas and Limits (quota_update, quota/read, quotaExceeded)](https://github.com/agentclientprotocol/agent-client-protocol/pull/2316)
 - [Partial Routing: Trace-Tuned Delegation for Resource-Efficient Agentic Workflows (arXiv 2611.33402)](https://arxiv.org/abs/2611.33402)
+- [HarnessTax: How Much Does the Harness Matter for Coding Agents? (arXiv 2612.05657)](https://arxiv.org/abs/2612.05657)
 
 ### `counterexamples`
 - [Beyond the Verdict: Agentic Code Judging with Verifiable Feedback (Arbiter)](https://arxiv.org/abs/2610.18760)
@@ -1272,6 +1302,9 @@ _Generated from 415 items. See `items.jsonl` / `corpus.db` for full fields._
 
 ### `decisions`
 - [Decision-Oriented Programming with Aporia (arXiv 2604.05203, revised)](https://arxiv.org/abs/2604.05203)
+
+### `defects`
+- [Locally Correct, Globally Wrong (arXiv 2612.04234) + The Placebo Improvement (arXiv 2612.02507)](https://arxiv.org/abs/2612.04234)
 
 ### `deferred-authority`
 - [Consumer-Time Validity in Stateful AI Runtimes: Verifying Recovered State and Deferred Authority (arXiv 2611.29004)](https://arxiv.org/abs/2611.29004)
@@ -1551,6 +1584,9 @@ _Generated from 415 items. See `items.jsonl` / `corpus.db` for full fields._
 - [Claude Code v2.1.333: stop one workflow agent, prompt consent/isByPerson for mods, Ask render site for permission prompts, skipped-vs-empty MCP fix](https://github.com/anthropics/claude-code/releases/tag/v2.1.333)
 - [Claude Code v2.1.334 + Codex rust-v0.173.0: permission cards say why, agent map, Rewind confirmation where no Undo, onFailure block hooks, refreshed approval/Guardian policy on running threads](https://github.com/anthropics/claude-code/releases/tag/v2.1.334)
 - [Also-noted: Session State Recovery (2612.00477), Issue-to-Merge pipeline in production (2612.01448), Context Clash (2612.00485), Supervise-Intervene-Improve robot fleets (2612.02316), Parse Don't Read (2612.00822), Code Slop (2612.01914), ACP #2938 auth state query to Preview](https://arxiv.org/abs/2612.00477)
+- [ACP #3032: client-set session titles (session/set_title) move to Preview](https://github.com/agentclientprotocol/agent-client-protocol/pull/3032)
+- [Compose: Orchestrating Coding Agents for Large-Scale Multi-Repository Code Migrations (arXiv 2612.06202)](https://arxiv.org/abs/2612.06202)
+- [Codex rust-v0.174.0 + Claude Code v2.1.336: docked Agent Command Center, /status with confirmed permissions, exec honors approvals; teammate prompts from Remote Control, compaction-gave-up line, no re-run of stopped turns](https://github.com/openai/codex/releases/tag/rust-v0.174.0)
 
 ### `forensics`
 - [Episteme: Trustworthy Coding Agents Through Tool Call Intent](https://arxiv.org/abs/2611.06563)
@@ -1629,6 +1665,7 @@ _Generated from 415 items. See `items.jsonl` / `corpus.db` for full fields._
 - [Getting a Grip: operating human-agent software teams through governed messages (yoars) (arXiv 2611.00689)](https://arxiv.org/abs/2611.00689)
 - [Also-noted: Omo (2611.27107), Epistemic Guard (2611.27095), developer/agent role split (2611.26668), OPCP runtime governance (2611.26966), HookEvo (2611.27294)](https://arxiv.org/abs/2611.27107)
 - [Also-noted: HGC Host Governance Contract (2611.40109), LeaveItOutBench absence conventions (2611.41768), Software->Solution Factory gate defects (2611.38501), Access Control from Permissions to Effects (2611.40914), BECOS (2611.40983), Model or Scaffold IRT (2611.41619), Flowsh (2611.41839)](https://arxiv.org/abs/2611.40109)
+- [Also-noted: ShellOrScreen (2612.04217), Trace Comparison (2612.04118), Agent Control as Code (2612.03493), Did the Finding Go Away? (2612.02546), Actions Without Reasons (2612.02919), ClarifySDK (2612.04314)](https://arxiv.org/abs/2612.04217)
 
 ### `graded-credit`
 - [Agent Benchmarks Stop Ranking Before They Run Out of Tasks (arXiv 2611.13541)](https://arxiv.org/abs/2611.13541)
@@ -1814,6 +1851,7 @@ _Generated from 415 items. See `items.jsonl` / `corpus.db` for full fields._
 - [Where Should the Supervisor of an LLM Agent Sit? (arXiv 2612.00080) + The Refusal Loop: When Enforcement Undermines Authorization (arXiv 2612.01151)](https://arxiv.org/abs/2612.00080)
 - [Review the Checks Instead of Code (arXiv 2612.01434) + Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug (arXiv 2612.02421)](https://arxiv.org/abs/2612.01434)
 - [Freehand: The Bitter Lesson Comes to Agent Harnesses (arXiv 2612.02442) + Can Coding-Agent Leaderboards Tell Whether a Harness Advantage Is Model-Specific? (arXiv 2612.00693)](https://arxiv.org/abs/2612.02442)
+- [HarnessTax: How Much Does the Harness Matter for Coding Agents? (arXiv 2612.05657)](https://arxiv.org/abs/2612.05657)
 
 ### `harness-config`
 - [AgentTorrent: A Dataset of Context and Harness Engineering Artifacts on GitHub (arXiv 2611.15436)](https://arxiv.org/abs/2611.15436)
@@ -1881,6 +1919,7 @@ _Generated from 415 items. See `items.jsonl` / `corpus.db` for full fields._
 - [Also-noted: Omo (2611.27107), Epistemic Guard (2611.27095), developer/agent role split (2611.26668), OPCP runtime governance (2611.26966), HookEvo (2611.27294)](https://arxiv.org/abs/2611.27107)
 - [Claude Code v2.1.332: compaction summary no longer shown as your prompt, declined calls not counted done, Remote Control waiting status, /permissions refuses dead rules, PreSkillShellCommand hook](https://github.com/anthropics/claude-code/releases/tag/v2.1.332)
 - [Claude Code v2.1.334 + Codex rust-v0.173.0: permission cards say why, agent map, Rewind confirmation where no Undo, onFailure block hooks, refreshed approval/Guardian policy on running threads](https://github.com/anthropics/claude-code/releases/tag/v2.1.334)
+- [Claude Code v2.1.335 (+ Codex: no new stable since rust-v0.173.0): Interrupt hook event with who/how, session.stop source/via, harness-audit, click-to-view, no re-run of prompted reply after restart](https://github.com/anthropics/claude-code/releases/tag/v2.1.335)
 
 ### `host-responsibility`
 - [When Neither Side Confirms: destructive tool approval across MCP servers and hosts (arXiv 2611.02527)](https://arxiv.org/abs/2611.02527)
@@ -1908,6 +1947,7 @@ _Generated from 415 items. See `items.jsonl` / `corpus.db` for full fields._
 - [ACP replay_complete merged (#2813) + v2 Idempotency Keys RFD (#2810) + repeated cancel/logout clarifications (#2808)](https://github.com/agentclientprotocol/agent-client-protocol/pull/2813)
 - [Idempotency Is Not Recovery: A Fault-Injection Study of Language-Model Agent Tool Actions](https://arxiv.org/abs/2611.23353)
 - [Agent Recovery Gone Wrong: Measuring Harm Beyond Duplicate Calls (arXiv 2611.31554) + Scoring Recovery-Time Agent Security (2611.31318)](https://arxiv.org/abs/2611.31554)
+- [Safe Continuation in LLM Agents: Runtime and Tool-Contract Boundaries (arXiv 2612.02524)](https://arxiv.org/abs/2612.02524)
 
 ### `ifc`
 - [Tether: Verified Stateful Policy Engine for System-Level Monitoring of Agents](https://arxiv.org/abs/2611.25599)
@@ -1957,6 +1997,10 @@ _Generated from 415 items. See `items.jsonl` / `corpus.db` for full fields._
 - [Episteme: Trustworthy Coding Agents Through Tool Call Intent](https://arxiv.org/abs/2611.06563)
 - [Cognitive Tours: Making Understanding a Deliverable in AI-Assisted Development (arXiv 2611.08456)](https://arxiv.org/abs/2611.08456)
 - [Tracybot: Preserving Developer Intent by Tracing Agent-Generated Code to Prompts (arXiv 2611.09395)](https://arxiv.org/abs/2611.09395)
+- [Where Did This Come From, and Why? marimo-lens (arXiv 2612.05904)](https://arxiv.org/abs/2612.05904)
+
+### `interface`
+- [Where Did This Come From, and Why? marimo-lens (arXiv 2612.05904)](https://arxiv.org/abs/2612.05904)
 
 ### `interop`
 - [Testing Conversation Preservation Across LLM APIs / isloss (arXiv 2611.15543)](https://arxiv.org/abs/2611.15543)
@@ -1996,6 +2040,7 @@ _Generated from 415 items. See `items.jsonl` / `corpus.db` for full fields._
 - [Claude Code v2.1.319 + ACP #2775/#2776: background MCP tasks, deny-instead-of-prompting, subagent task attribution, cancel = foreground only](https://github.com/anthropics/claude-code/releases/tag/v2.1.319)
 - [Claude Code v2.1.330: worktree exit no longer deletes another session's worktree, approval notes survive failed tools, stopped subagents stay stopped, unanswerable rm gates refuse](https://github.com/anthropics/claude-code/releases/tag/v2.1.330)
 - [Visual Studio Code 1.148: attention Inbox, shell passwords routed to the program not the model, unanswerable prompts cancelled, per-host sandbox profiles, Agent Host Protocol 1.1.0](https://code.visualstudio.com/updates/v1_148)
+- [Claude Code v2.1.335 (+ Codex: no new stable since rust-v0.173.0): Interrupt hook event with who/how, session.stop source/via, harness-audit, click-to-view, no re-run of prompted reply after restart](https://github.com/anthropics/claude-code/releases/tag/v2.1.335)
 
 ### `interventions`
 - [TransHarness: From Benchmark Overfitting to Transferable Harness Evolution (arXiv 2611.33757)](https://arxiv.org/abs/2611.33757)
@@ -2057,6 +2102,8 @@ _Generated from 415 items. See `items.jsonl` / `corpus.db` for full fields._
 - [Can You Undo It? Reversibility Classes for AI Agent Actions (arXiv 2611.22075)](https://arxiv.org/abs/2611.22075)
 - [Also-noted: Per-Attack Blocking Hides Catalog Vulnerability (2611.31338), Below the Stopwatch (2611.31460), fork() for Agents (2611.31727), TimeTravelContainer (2611.32255), ShellBench (2611.32946), One Step Four Clocks (2611.31522)](https://arxiv.org/abs/2611.31338)
 - [The Detour Is the Danger: Preserving Security During LLM Agent Recovery (arXiv 2611.33605)](https://arxiv.org/abs/2611.33605)
+- [Right Intent, Malicious Action: Intent-Bound Authorization for MCP Tool Calls (arXiv 2612.03586)](https://arxiv.org/abs/2612.03586)
+- [OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant (arXiv 2612.04826) + When the Price Matches but the Order Changes (arXiv 2612.05226)](https://arxiv.org/abs/2612.04826)
 
 ### `memory`
 - [Stratum: Repository Memory for Coding Agents Beyond the Context Window (arXiv 2610.36153)](https://arxiv.org/abs/2610.36153)
@@ -2077,8 +2124,14 @@ _Generated from 415 items. See `items.jsonl` / `corpus.db` for full fields._
 ### `memory-files`
 - [Precedent or Intent? What Coding Agents Follow When Evolving Existing Code (+ Security Impact of Memory Files)](https://arxiv.org/abs/2610.38244)
 
+### `merge-readiness`
+- [MergeReady-Bench: Evaluating and Improving Coding Agents Beyond Test Passing (arXiv 2612.02506)](https://arxiv.org/abs/2612.02506)
+
 ### `metacognition`
 - [Metacognitive Scaffolds Create Productive Friction for AI-Assisted Knowledge Work (arXiv 2610.30945)](https://arxiv.org/abs/2610.30945)
+
+### `migration`
+- [Compose: Orchestrating Coding Agents for Large-Scale Multi-Repository Code Migrations (arXiv 2612.06202)](https://arxiv.org/abs/2612.06202)
 
 ### `mobile`
 - [Cursor: Remote control for local agents (iOS)](https://cursor.com/changelog/remote-control-local-agents)
@@ -2122,11 +2175,17 @@ _Generated from 415 items. See `items.jsonl` / `corpus.db` for full fields._
 ### `multi-agent-handoff`
 - [Ream: Unfolding Mutual Awareness in Human-Agent Workspaces](https://arxiv.org/abs/2610.09497)
 
+### `multi-repo`
+- [Compose: Orchestrating Coding Agents for Large-Scale Multi-Repository Code Migrations (arXiv 2612.06202)](https://arxiv.org/abs/2612.06202)
+
 ### `multi-surface`
 - [ACP RFD PR #2394: define a session's last change, and how to catch up to it](https://github.com/agentclientprotocol/agent-client-protocol/pull/2394)
 
 ### `mutual-awareness`
 - [Ream: Unfolding Mutual Awareness in Human-Agent Workspaces](https://arxiv.org/abs/2610.09497)
+
+### `naming`
+- [ACP #3032: client-set session titles (session/set_title) move to Preview](https://github.com/agentclientprotocol/agent-client-protocol/pull/3032)
 
 ### `noise`
 - [SPRING-5: Measuring Tool Documentation Repair by Efficiency (arXiv 2611.10040)](https://arxiv.org/abs/2611.10040)
@@ -2138,9 +2197,15 @@ _Generated from 415 items. See `items.jsonl` / `corpus.db` for full fields._
 - [Vibetrace: From Watching to Steering via execution traces (arXiv 2611.04466)](https://arxiv.org/abs/2611.04466)
 - [Agentic Path Maps: exposing paths the agent didn't take (arXiv 2611.04183)](https://arxiv.org/abs/2611.04183)
 
+### `notebooks`
+- [Where Did This Come From, and Why? marimo-lens (arXiv 2612.05904)](https://arxiv.org/abs/2612.05904)
+
 ### `notice`
 - [ACP Session Notices RFD (Preview)](https://agentclientprotocol.com/rfds/session-notices)
 - [ACP Session Compaction RFD → Completed (stable in v1 and v2)](https://agentclientprotocol.com/rfds/session-compaction)
+
+### `null-control`
+- [Locally Correct, Globally Wrong (arXiv 2612.04234) + The Placebo Improvement (arXiv 2612.02507)](https://arxiv.org/abs/2612.04234)
 
 ### `obligations`
 - [Agentic Interpretation: Harness-Governed Evidence Construction (AgInt, arXiv 2610.23996)](https://arxiv.org/abs/2610.23996)
@@ -2166,6 +2231,7 @@ _Generated from 415 items. See `items.jsonl` / `corpus.db` for full fields._
 - [Humanize: Judgement Engineering for Agentic Coding (arXiv 2610.08900)](https://arxiv.org/abs/2610.08900)
 - [GitHub Copilot dynamic workflows (CLI, app, SDK)](https://github.blog/changelog/2026-10-01-dynamic-workflows-in-copilot-cli-and-the-copilot-app/)
 - [WorkflowArena: Executable Workflow Orchestration in Multi-Agent Systems (arXiv 2611.12856)](https://arxiv.org/abs/2611.12856)
+- [Compose: Orchestrating Coding Agents for Large-Scale Multi-Repository Code Migrations (arXiv 2612.06202)](https://arxiv.org/abs/2612.06202)
 
 ### `orchestrator`
 - [Do Senior Agents Do Their Job? Measuring Role Integrity in How LLM Agents Use Subordinate Material (RI-Bench)](https://arxiv.org/abs/2611.27139)
@@ -2321,6 +2387,9 @@ _Generated from 415 items. See `items.jsonl` / `corpus.db` for full fields._
 - [Losing and Reclaiming Control: How People Describe Control Breakdowns in Public AI Coding-Agent Incidents (arXiv 2611.40089)](https://arxiv.org/abs/2611.40089)
 - [Explicit authorization scope improves LLM-based permission checking in coding agents (arXiv 2611.39420)](https://arxiv.org/abs/2611.39420)
 - [Claude Code v2.1.333: stop one workflow agent, prompt consent/isByPerson for mods, Ask render site for permission prompts, skipped-vs-empty MCP fix](https://github.com/anthropics/claude-code/releases/tag/v2.1.333)
+- [OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant (arXiv 2612.04826) + When the Price Matches but the Order Changes (arXiv 2612.05226)](https://arxiv.org/abs/2612.04826)
+- [Codex rust-v0.174.0 + Claude Code v2.1.336: docked Agent Command Center, /status with confirmed permissions, exec honors approvals; teammate prompts from Remote Control, compaction-gave-up line, no re-run of stopped turns](https://github.com/openai/codex/releases/tag/rust-v0.174.0)
+- [Also-noted: TagOut (2612.04470), Don't Over-Engineer It (2612.04613), Knowledge-Action Gap (2612.04866), Cancellation Is Not Reclamation (2612.04803), Which Read Supplied That Reply? (2612.04590), PrismGuard (2612.06137)](https://arxiv.org/abs/2612.04470)
 
 ### `personalization`
 - [Preference Is Not Permission: Personalizing the Auto-Purchase Line in Agentic Commerce (arXiv 2610.29216)](https://arxiv.org/abs/2610.29216)
@@ -2416,6 +2485,9 @@ _Generated from 415 items. See `items.jsonl` / `corpus.db` for full fields._
 - [AgentTorrent: A Dataset of Context and Harness Engineering Artifacts on GitHub (arXiv 2611.15436)](https://arxiv.org/abs/2611.15436)
 - [Claude Code v2.1.325: plan saved elsewhere with warning, 'couldn't check' honesty, ask-first unattended defaults](https://github.com/anthropics/claude-code/releases/tag/v2.1.325)
 - [ACP #2845 Plan Operations to Preview + #2843 session cursors unstable schema](https://github.com/agentclientprotocol/agent-client-protocol/pull/2845)
+
+### `pointing`
+- [Where Did This Come From, and Why? marimo-lens (arXiv 2612.05904)](https://arxiv.org/abs/2612.05904)
 
 ### `policy`
 - [Preference Is Not Permission: Personalizing the Auto-Purchase Line in Agentic Commerce (arXiv 2610.29216)](https://arxiv.org/abs/2610.29216)
@@ -2559,6 +2631,8 @@ _Generated from 415 items. See `items.jsonl` / `corpus.db` for full fields._
 - [ACP RFD #3019: Elicitation custom answers (customAnswer keyword, customAnswers capability)](https://github.com/agentclientprotocol/agent-client-protocol/pull/3019)
 - [Execution-Bound Authorization for Delegated AI Agents (arXiv 2612.00103) + Show, Don't Tell: Execution Evidence as a Prerequisite for Tool Use (arXiv 2612.01175)](https://arxiv.org/abs/2612.00103)
 - [Also-noted: Session State Recovery (2612.00477), Issue-to-Merge pipeline in production (2612.01448), Context Clash (2612.00485), Supervise-Intervene-Improve robot fleets (2612.02316), Parse Don't Read (2612.00822), Code Slop (2612.01914), ACP #2938 auth state query to Preview](https://arxiv.org/abs/2612.00477)
+- [Right Intent, Malicious Action: Intent-Bound Authorization for MCP Tool Calls (arXiv 2612.03586)](https://arxiv.org/abs/2612.03586)
+- [ACP #3032: client-set session titles (session/set_title) move to Preview](https://github.com/agentclientprotocol/agent-client-protocol/pull/3032)
 
 ### `provenance`
 - [Understanding and Mitigating Cross-Session Attacks via Persistent Artifacts in Agent Skill Composition (arXiv 2610.13227)](https://arxiv.org/abs/2610.13227)
@@ -2579,6 +2653,8 @@ _Generated from 415 items. See `items.jsonl` / `corpus.db` for full fields._
 - [SudoBench: A Contextual Authorization Benchmark for LLM Agents (arXiv 2611.35886)](https://arxiv.org/abs/2611.35886)
 - [Claude Code v2.1.333: stop one workflow agent, prompt consent/isByPerson for mods, Ask render site for permission prompts, skipped-vs-empty MCP fix](https://github.com/anthropics/claude-code/releases/tag/v2.1.333)
 - [Information Needs in Code Review: What Can an Agent's Trajectory Answer? (arXiv 2611.40622)](https://arxiv.org/abs/2611.40622)
+- [Where Did This Come From, and Why? marimo-lens (arXiv 2612.05904)](https://arxiv.org/abs/2612.05904)
+- [Also-noted: TagOut (2612.04470), Don't Over-Engineer It (2612.04613), Knowledge-Action Gap (2612.04866), Cancellation Is Not Reclamation (2612.04803), Which Read Supplied That Reply? (2612.04590), PrismGuard (2612.06137)](https://arxiv.org/abs/2612.04470)
 
 ### `provider-identity`
 - [When Tool Names Are Not Identities: MCP Provider Misbinding (arXiv 2611.21577)](https://arxiv.org/abs/2611.21577)
@@ -2623,6 +2699,7 @@ _Generated from 415 items. See `items.jsonl` / `corpus.db` for full fields._
 - [From Denial to Detour: How Recovery Hints Enable Authorization Bypass in LLM Agents (arXiv 2611.37500)](https://arxiv.org/abs/2611.37500)
 - [Losing and Reclaiming Control: How People Describe Control Breakdowns in Public AI Coding-Agent Incidents (arXiv 2611.40089)](https://arxiv.org/abs/2611.40089)
 - [Also-noted: Session State Recovery (2612.00477), Issue-to-Merge pipeline in production (2612.01448), Context Clash (2612.00485), Supervise-Intervene-Improve robot fleets (2612.02316), Parse Don't Read (2612.00822), Code Slop (2612.01914), ACP #2938 auth state query to Preview](https://arxiv.org/abs/2612.00477)
+- [Safe Continuation in LLM Agents: Runtime and Tool-Contract Boundaries (arXiv 2612.02524)](https://arxiv.org/abs/2612.02524)
 
 ### `refusal-state`
 - [Recoverability and Verifier Strength: Preconditions for Unattended Agent Self-Improvement (arXiv 2610.27465)](https://arxiv.org/abs/2610.27465)
@@ -2717,6 +2794,7 @@ _Generated from 415 items. See `items.jsonl` / `corpus.db` for full fields._
 - [ACP #2852 Agents MUST cancel abandoned requests + #2862 retry classes + #2857 resume without replay + draft RFDs #2848 state/scope annotations and #2853 v1 command subject](https://github.com/agentclientprotocol/agent-client-protocol/pull/2852)
 - [ACP #2939 subagent sessions stabilized in v1 + #2930 explicit Reject binding + #2929 cancel scoped to foreground + #2926 no auto-resend after reconnect + #2927 replay_complete guarantees (open #2937 x-state/x-scope hints)](https://github.com/agentclientprotocol/agent-client-protocol/pull/2939)
 - [Agent Recovery Gone Wrong: Measuring Harm Beyond Duplicate Calls (arXiv 2611.31554) + Scoring Recovery-Time Agent Security (2611.31318)](https://arxiv.org/abs/2611.31554)
+- [Safe Continuation in LLM Agents: Runtime and Tool-Contract Boundaries (arXiv 2612.02524)](https://arxiv.org/abs/2612.02524)
 
 ### `return-to-work`
 - [Also-noted: Omo (2611.27107), Epistemic Guard (2611.27095), developer/agent role split (2611.26668), OPCP runtime governance (2611.26966), HookEvo (2611.27294)](https://arxiv.org/abs/2611.27107)
@@ -2755,6 +2833,10 @@ _Generated from 415 items. See `items.jsonl` / `corpus.db` for full fields._
 - [Waypoint: Collaborative Planning and Authorising with Coding Agents (arXiv 2611.36197)](https://arxiv.org/abs/2611.36197)
 - [Also-noted: Interactive Prompting Assistant (2611.35585), Compiling Agent Traces into Typed Workflows (2611.36322), Harness Tax for GUI Agents (2611.36377), Gleipnir one-pass monitors (2611.35673), Human reviewers and LLM security patches (2611.37680)](https://arxiv.org/abs/2611.35585)
 - [Review the Checks Instead of Code (arXiv 2612.01434) + Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug (arXiv 2612.02421)](https://arxiv.org/abs/2612.01434)
+- [MergeReady-Bench: Evaluating and Improving Coding Agents Beyond Test Passing (arXiv 2612.02506)](https://arxiv.org/abs/2612.02506)
+- [Locally Correct, Globally Wrong (arXiv 2612.04234) + The Placebo Improvement (arXiv 2612.02507)](https://arxiv.org/abs/2612.04234)
+- [TraceMetis: Towards Agent Comprehensibility (arXiv 2612.05953)](https://arxiv.org/abs/2612.05953)
+- [Compose: Orchestrating Coding Agents for Large-Scale Multi-Repository Code Migrations (arXiv 2612.06202)](https://arxiv.org/abs/2612.06202)
 
 ### `review-gates`
 - [Beyond the Verdict: Agentic Code Judging with Verifiable Feedback (Arbiter)](https://arxiv.org/abs/2610.18760)
@@ -2867,6 +2949,7 @@ _Generated from 415 items. See `items.jsonl` / `corpus.db` for full fields._
 - [SideTaskBench: Measuring Unauthorized Side-Task Delivery in Coding Agents (arXiv 2611.14548)](https://arxiv.org/abs/2611.14548)
 - [Intent Contracts: Taking Tools Away from Agents](https://arxiv.org/abs/2611.24025)
 - [Explicit authorization scope improves LLM-based permission checking in coding agents (arXiv 2611.39420)](https://arxiv.org/abs/2611.39420)
+- [Also-noted: TagOut (2612.04470), Don't Over-Engineer It (2612.04613), Knowledge-Action Gap (2612.04866), Cancellation Is Not Reclamation (2612.04803), Which Read Supplied That Reply? (2612.04590), PrismGuard (2612.06137)](https://arxiv.org/abs/2612.04470)
 
 ### `secrets`
 - [Visual Studio Code 1.148: attention Inbox, shell passwords routed to the program not the model, unanswerable prompts cancelled, per-host sandbox profiles, Agent Host Protocol 1.1.0](https://code.visualstudio.com/updates/v1_148)
@@ -2894,6 +2977,8 @@ _Generated from 415 items. See `items.jsonl` / `corpus.db` for full fields._
 - [From Denial to Detour: How Recovery Hints Enable Authorization Bypass in LLM Agents (arXiv 2611.37500)](https://arxiv.org/abs/2611.37500)
 - [Where Should the Supervisor of an LLM Agent Sit? (arXiv 2612.00080) + The Refusal Loop: When Enforcement Undermines Authorization (arXiv 2612.01151)](https://arxiv.org/abs/2612.00080)
 - [Execution-Bound Authorization for Delegated AI Agents (arXiv 2612.00103) + Show, Don't Tell: Execution Evidence as a Prerequisite for Tool Use (arXiv 2612.01175)](https://arxiv.org/abs/2612.00103)
+- [Right Intent, Malicious Action: Intent-Bound Authorization for MCP Tool Calls (arXiv 2612.03586)](https://arxiv.org/abs/2612.03586)
+- [OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant (arXiv 2612.04826) + When the Price Matches but the Order Changes (arXiv 2612.05226)](https://arxiv.org/abs/2612.04826)
 
 ### `security-review`
 - [Snyk VulnBench 2.0: How Deterministic SAST and AI Security Agents Divide the Work](https://arxiv.org/abs/2610.38617)
@@ -2918,6 +3003,7 @@ _Generated from 415 items. See `items.jsonl` / `corpus.db` for full fields._
 
 ### `session`
 - [ACP PR #2765: stabilize client-provided system prompt](https://github.com/agentclientprotocol/agent-client-protocol/pull/2765)
+- [ACP #3032: client-set session titles (session/set_title) move to Preview](https://github.com/agentclientprotocol/agent-client-protocol/pull/3032)
 
 ### `session-history`
 - [Claude Code v2.1.318 release notes](https://github.com/anthropics/claude-code/releases/tag/v2.1.318)
@@ -3002,6 +3088,7 @@ _Generated from 415 items. See `items.jsonl` / `corpus.db` for full fields._
 ### `state`
 - [ACP PR #2510: Client handling of unknown v2 session states and tool statuses (+ #2509 timeline placement, #2508 cancel scope, #2523 cancellation stop reasons)](https://github.com/agentclientprotocol/agent-client-protocol/pull/2510)
 - [Consumer-Time Validity in Stateful AI Runtimes: Verifying Recovered State and Deferred Authority (arXiv 2611.29004)](https://arxiv.org/abs/2611.29004)
+- [Safe Continuation in LLM Agents: Runtime and Tool-Contract Boundaries (arXiv 2612.02524)](https://arxiv.org/abs/2612.02524)
 
 ### `status`
 - [ACP Session Notices RFD (Preview)](https://agentclientprotocol.com/rfds/session-notices)
@@ -3029,6 +3116,9 @@ _Generated from 415 items. See `items.jsonl` / `corpus.db` for full fields._
 - [Your Wish Is My Commit: Over-Compliant Refactoring in AI Coding Agents (arXiv 2610.36346)](https://arxiv.org/abs/2610.36346)
 - [Also-noted: Done But Still Working (2611.22901), Passing Checks Do Not Establish Completion (2611.22835), LMLineage (2611.22511), SWE-WhatIf (2611.21095), AgentFaultBench (2611.20711)](https://arxiv.org/abs/2611.22901)
 
+### `subagent`
+- [MergeReady-Bench: Evaluating and Improving Coding Agents Beyond Test Passing (arXiv 2612.02506)](https://arxiv.org/abs/2612.02506)
+
 ### `subagents`
 - [ACP subagents RFD (merged 2026-09-30)](https://github.com/agentclientprotocol/agent-client-protocol/pull/1992)
 - [Claude Code v2.1.304: decider "person", skipped-hook transcript lines, layered settings.read, sub-agent status line](https://github.com/anthropics/claude-code/releases/tag/v2.1.304)
@@ -3044,6 +3134,7 @@ _Generated from 415 items. See `items.jsonl` / `corpus.db` for full fields._
 - [When Are Parallel Subagents Effective for Coding? An Empirical Study on Repository Construction (arXiv 2611.33893)](https://arxiv.org/abs/2611.33893)
 - [Partial Routing: Trace-Tuned Delegation for Resource-Efficient Agentic Workflows (arXiv 2611.33402)](https://arxiv.org/abs/2611.33402)
 - [Everything Is a Commit: git-harness, a Git-Native Coding Agent Harness (arXiv 2611.40368)](https://arxiv.org/abs/2611.40368)
+- [HarnessTax: How Much Does the Harness Matter for Coding Agents? (arXiv 2612.05657)](https://arxiv.org/abs/2612.05657)
 
 ### `subtasks`
 - [Spine: Compiling Subtask Trees into Structured Context for Long-Horizon Coding Agents (arXiv 2610.37224)](https://arxiv.org/abs/2610.37224)
@@ -3067,6 +3158,7 @@ _Generated from 415 items. See `items.jsonl` / `corpus.db` for full fields._
 - [Airlock: Bounding the Multi-Agent Blast Radius via Selective Online Containment](https://arxiv.org/abs/2611.06727)
 - [From Delegation to Action Approval: Developers' Practices with AI Coding Agents (arXiv 2611.10058)](https://arxiv.org/abs/2611.10058)
 - [Feeling Easier, Working Harder: Cognitive Load in AI-Assisted Code Comprehension (arXiv 2611.12019)](https://arxiv.org/abs/2611.12019)
+- [TraceMetis: Towards Agent Comprehensibility (arXiv 2612.05953)](https://arxiv.org/abs/2612.05953)
 
 ### `supervisor`
 - [Where Should the Supervisor of an LLM Agent Sit? (arXiv 2612.00080) + The Refusal Loop: When Enforcement Undermines Authorization (arXiv 2612.01151)](https://arxiv.org/abs/2612.00080)
@@ -3127,6 +3219,9 @@ _Generated from 415 items. See `items.jsonl` / `corpus.db` for full fields._
 ### `tool-change`
 - [Experience Rot: Experienced Agents Fail Where Novices Succeed (arXiv 2611.20922)](https://arxiv.org/abs/2611.20922)
 
+### `tool-contract`
+- [Safe Continuation in LLM Agents: Runtime and Tool-Contract Boundaries (arXiv 2612.02524)](https://arxiv.org/abs/2612.02524)
+
 ### `tool-discipline`
 - [MCPHallu: Benchmarking Reasoning, Execution, and Memory Hallucinations in MCP Agents](https://arxiv.org/abs/2611.07689)
 
@@ -3159,6 +3254,8 @@ _Generated from 415 items. See `items.jsonl` / `corpus.db` for full fields._
 - [Who Verifies the Tools? How Warped Formatters Mislead Agents and Their Verifiers (arXiv 2610.32110)](https://arxiv.org/abs/2610.32110)
 - [StateMirror: Pre-Execution Detection of Hallucinated Tool Calls in Coding Agents (arXiv 2610.32648)](https://arxiv.org/abs/2610.32648)
 - [SPRING-5: Measuring Tool Documentation Repair by Efficiency (arXiv 2611.10040)](https://arxiv.org/abs/2611.10040)
+- [HarnessTax: How Much Does the Harness Matter for Coding Agents? (arXiv 2612.05657)](https://arxiv.org/abs/2612.05657)
+- [Also-noted: TagOut (2612.04470), Don't Over-Engineer It (2612.04613), Knowledge-Action Gap (2612.04866), Cancellation Is Not Reclamation (2612.04803), Which Read Supplied That Reply? (2612.04590), PrismGuard (2612.06137)](https://arxiv.org/abs/2612.04470)
 
 ### `trace`
 - [Agents Need Supervision Surfaces](https://blakecrosley.com/blog/agents-need-supervision-surfaces)
@@ -3201,6 +3298,8 @@ _Generated from 415 items. See `items.jsonl` / `corpus.db` for full fields._
 - [Trace2Eval: Contextualized Evaluation of Coding Agents from Real-World Traces](https://arxiv.org/abs/2611.06506)
 - [Task-efficient agent evaluation using cached traces](https://arxiv.org/abs/2611.06803)
 - [Replay Is a Family of Assertions: Fork-Safety in Event-Sourced Agent Runtimes](https://arxiv.org/abs/2611.06924)
+- [Also-noted: ShellOrScreen (2612.04217), Trace Comparison (2612.04118), Agent Control as Code (2612.03493), Did the Finding Go Away? (2612.02546), Actions Without Reasons (2612.02919), ClarifySDK (2612.04314)](https://arxiv.org/abs/2612.04217)
+- [TraceMetis: Towards Agent Comprehensibility (arXiv 2612.05953)](https://arxiv.org/abs/2612.05953)
 
 ### `trajectories`
 - [Dependable Long-Horizon LLM Agents: Where Errors Enter and Which Controls Reach Them (arXiv 2611.13254)](https://arxiv.org/abs/2611.13254)
@@ -3236,6 +3335,7 @@ _Generated from 415 items. See `items.jsonl` / `corpus.db` for full fields._
 
 ### `trust`
 - [Coding with "Enemy": Can Human Developers Detect AI Agent Sabotage? (arXiv 2606.05647)](https://arxiv.org/abs/2606.05647)
+- [MergeReady-Bench: Evaluating and Improving Coding Agents Beyond Test Passing (arXiv 2612.02506)](https://arxiv.org/abs/2612.02506)
 
 ### `trust-boundary`
 - [Signed but Not Safe: Requirement Integrity in Multi-Agent LLM Handoffs](https://arxiv.org/abs/2611.07483)
@@ -3296,6 +3396,7 @@ _Generated from 415 items. See `items.jsonl` / `corpus.db` for full fields._
 - [GitHub Copilot assisted permissions generally available](https://github.blog/changelog/2026-10-26-github-copilot-assisted-permissions-generally-available)
 - [Visual Studio Code 1.148: attention Inbox, shell passwords routed to the program not the model, unanswerable prompts cancelled, per-host sandbox profiles, Agent Host Protocol 1.1.0](https://code.visualstudio.com/updates/v1_148)
 - [Claude Code v2.1.334 + Codex rust-v0.173.0: permission cards say why, agent map, Rewind confirmation where no Undo, onFailure block hooks, refreshed approval/Guardian policy on running threads](https://github.com/anthropics/claude-code/releases/tag/v2.1.334)
+- [Claude Code v2.1.335 (+ Codex: no new stable since rust-v0.173.0): Interrupt hook event with who/how, session.stop source/via, harness-audit, click-to-view, no re-run of prompted reply after restart](https://github.com/anthropics/claude-code/releases/tag/v2.1.335)
 
 ### `verification`
 - [Beyond the Verdict: Agentic Code Judging with Verifiable Feedback (Arbiter)](https://arxiv.org/abs/2610.18760)
@@ -3324,6 +3425,7 @@ _Generated from 415 items. See `items.jsonl` / `corpus.db` for full fields._
 - [Information Needs in Code Review: What Can an Agent's Trajectory Answer? (arXiv 2611.40622)](https://arxiv.org/abs/2611.40622)
 - [Proceeding After Seeing: When Coding Agents Act on Users' False Claims About the Code (arXiv 2612.01056)](https://arxiv.org/abs/2612.01056)
 - [Review the Checks Instead of Code (arXiv 2612.01434) + Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug (arXiv 2612.02421)](https://arxiv.org/abs/2612.01434)
+- [Locally Correct, Globally Wrong (arXiv 2612.04234) + The Placebo Improvement (arXiv 2612.02507)](https://arxiv.org/abs/2612.04234)
 
 ### `verification-debt`
 - [The Socratic PAUSE: safeguarding scientific judgement at AI speed (arXiv 2611.34222)](https://arxiv.org/abs/2611.34222)
@@ -3346,6 +3448,7 @@ _Generated from 415 items. See `items.jsonl` / `corpus.db` for full fields._
 ### `visualization`
 - [Graphectory Viewer: process-centric agent trajectory graphs (arXiv 2608.17195, ASE '26 tool)](https://arxiv.org/abs/2608.17195)
 - [Agent ATO: interaction-timeline lanes from coding-agent logs (arXiv 2609.08301)](https://arxiv.org/abs/2609.08301)
+- [TraceMetis: Towards Agent Comprehensibility (arXiv 2612.05953)](https://arxiv.org/abs/2612.05953)
 
 ### `voice`
 - [Also-noted: ACP RFD #2995 live voice sessions, Talea commitments (2611.33373), What Must LLM Agents Communicate (2611.33318), MGMem (2611.33174)](https://github.com/agentclientprotocol/agent-client-protocol/pull/2995)
