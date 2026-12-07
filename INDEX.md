@@ -1,8 +1,17 @@
 # Corpus index (by tag)
 
-_Generated from 422 items. See `items.jsonl` / `corpus.db` for full fields._
+_Generated from 429 items. See `items.jsonl` / `corpus.db` for full fields._
 
 ## By date
+
+### 2026-12-07
+- [Same Runs, Different Winner: Step-Limit Leaderboards Can Pick the Wrong Coding Agent (arXiv 2612.06816)](https://arxiv.org/abs/2612.06816)
+- [What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarks (arXiv 2612.06911)](https://arxiv.org/abs/2612.06911)
+- [Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents (arXiv 2612.07857)](https://arxiv.org/abs/2612.07857)
+- [AI Agents Can Self-Govern (arXiv 2612.07908)](https://arxiv.org/abs/2612.07908)
+- [ACP: Session options moves to Preview (#2941) + proxies follow a lower successor version (#3055)](https://github.com/agentclientprotocol/agent-client-protocol/pull/2941)
+- [Claude Code v2.1.337: mods get panes and picture cards, /plugin install from git address, built_in on hook MCP details, background skills](https://github.com/anthropics/claude-code/releases/tag/v2.1.337)
+- [Also-noted: Jinx (2612.07624), Generate First, Fix Together (2612.07731)](https://arxiv.org/abs/2612.07624)
 
 ### 2026-12-04
 - [HarnessTax: How Much Does the Harness Matter for Coding Agents? (arXiv 2612.05657)](https://arxiv.org/abs/2612.05657)
